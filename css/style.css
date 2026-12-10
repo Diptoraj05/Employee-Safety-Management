@@ -1,0 +1,249 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+
+    background-image:url("../Images/NTPC plant pic .jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.main-container{
+    display:flex;
+    height:100vh;
+    background:rgba(0,0,0,0.35);
+}
+
+/* LEFT */
+
+.left-section{
+    width:60%;
+
+    background:transparent;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:60px;
+    color:white;
+}
+
+.content{
+    max-width:650px;
+    text-align: center;
+}
+
+.content h4{
+    margin-bottom:20px;
+    color:#FF6B00;
+}
+
+.content h1{
+    font-size:4.5rem;
+    font-weight:700;
+    line-height:1.1;
+
+    color:white;
+
+    text-shadow:
+        0 3px 10px rgba(0,0,0,0.8);
+
+    margin-bottom:25px;
+}
+
+.content p{
+    font-size:1.35rem;
+    color:#ffffff;
+
+    text-shadow:
+        0 2px 6px rgba(0,0,0,0.8);
+}
+
+/* RIGHT */
+
+.right-section{
+    width:40%;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(8px);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CARD */
+
+.login-box{
+    width:430px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.25);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.3);
+}
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.btn-primary{
+    background:#0D6EFD;
+
+    border:none;
+
+    height:50px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    border-radius:10px;
+}
+
+.btn-primary:hover{
+    background:#0B5ED7;
+    transform:translateY(-2px);
+}
+.login-icon{
+    text-align:center;
+    font-size:45px;
+    color:#0D6EFD;
+    margin-bottom:15px;
+}
+
+.login-subtitle{
+    text-align:center;
+    color:#444;
+    margin-bottom:25px;
+}
+
+.login-options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:20px;
+
+    font-size:14px;
+}
+
+.login-options a{
+    text-decoration:none;
+    color:#222;
+    font-weight: 500;
+}
+
+.login-options a:hover{
+    color: #000;
+    text-decoration:underline;
+
+}
+.features{
+    margin-top:40px;
+}
+
+.feature-item{
+    margin-bottom:15px;
+
+    font-size:18px;
+
+    color:#ffffff;
+
+    padding:12px 15px;
+
+    border-left:4px solid #FF6B00;
+
+    background:rgba(0,0,0,0.45);
+
+    border-radius:8px;
+
+    max-width:600px;
+    
+    margin-left:auto;
+    
+    margin-right:auto;
+}
+.footer-text{
+    text-align:center;
+    margin-top:20px;
+    color:#888;
+    font-size:12px;
+}
+.feature-item{
+    transition:0.3s;
+}
+
+.feature-item:hover{
+    transform:translateX(8px);
+}
+.logo-center{
+    display:flex;
+    justify-content:center;
+    margin-bottom:30px;
+}
+
+.ntpc-logo-large{
+    width:140px;
+    height:140px;
+
+    object-fit:contain;
+
+    border-radius:15px;
+
+    background:white;
+
+    padding:8px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+.btn-primary:hover{
+    background:#0B5ED7;
+}
+.login-box h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0D2A4A;
+    font-weight: 100;
+}
+
+.login-options label{
+    color:#333;
+}
+
+.footer-text{
+    text-align:center;
+    margin-top:20px;
+    color:#444;
+    font-size:12px;
+}
+.form-control{
+    background:rgba(255,255,255,0.15);
+    border:1px solid rgba(255,255,255,0.3);
+    color:white;
+}
+
+.form-control::placeholder{
+    color:#e0e0e0;
+}
+
+.form-control:focus{
+    background:rgba(255,255,255,0.2);
+    color:white;
+}
